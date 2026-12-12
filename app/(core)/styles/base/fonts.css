@@ -1,0 +1,37 @@
+/* ============================================================================
+   FONTS — Persian face (Peyda)
+
+   `--font-peyda` is produced by next/font/local (app/(core)/fonts/peyda.ts)
+   and set on <html> as a class. Here we only decide which document uses it:
+
+     default        the system stack in --font-body (tokens.css)
+     [data-lang=fa] Peyda first, system stack as the fallback
+
+   `data-lang` is written before first paint by the inline script in
+   app/layout.tsx, so the Persian page never flashes the Latin face.
+   ============================================================================ */
+
+/* Persian-only build: Peyda is the site font everywhere. `:root` matches the
+   specificity of tokens.css; this file is imported last, so it wins. */
+:root {
+  --font-body: var(--font-peyda), "Tahoma", "Segoe UI", sans-serif;
+}
+
+/* Persian reads better with a slightly taller line and looser letter shapes
+   than the Latin default. Numbers stay tabular in tables and stats. */
+html[data-lang="fa"] body {
+  line-height: 1.75;
+  letter-spacing: 0;
+}
+
+/* Code, formulas and identifiers are not Persian text: keep them monospace
+   and left-to-right even inside an RTL page. */
+html[data-lang="fa"] code,
+html[data-lang="fa"] pre,
+html[data-lang="fa"] kbd,
+html[data-lang="fa"] .katex,
+html[data-lang="fa"] .ace_editor {
+  font-family: var(--font-mono);
+  direction: ltr;
+  text-align: left;
+}

@@ -1,0 +1,469 @@
+# PhysicsHub simulation context
+
+> Expanded educational context for the interactive simulations listed in [llms.txt](https://physicshub.github.io/llms.txt). This file is generated from the same catalogue and overview data rendered by the site.
+
+## [توپ جهنده](https://physicshub.github.io/simulations/BouncingBall)
+
+توپی در خط راست با سرعت ثابت حرکت می‌کند تا به دیوار برسد و بازگردد. ساده‌ترین مدل ممکن حرکت و برخورد: سرعت، بازتاب، و — وقتی گرانش و ضریب بازگشت روشن شوند — از دست رفتن انرژی در هر جهش. دیدن اینکه یک مؤلفه سرعت در هر دیوار برعکس می‌شود، مفهوم بردار را عینی می‌کند.
+
+- Educational levels: متوسطه اول, دبستان
+- Difficulty: پایه
+- Topics: سینماتیک, برخورد
+
+### Controls
+- جرم
+- قطر توپ
+- گرانش
+- ضریب بازگشت
+
+### Key concepts
+- سرعت به‌عنوان بردار
+- حرکت یکنواخت (سرعت ثابت)
+- بازتاب کشسان از یک سطح
+- ضریب بازگشت
+
+### Governing formulas
+- حرکت یکنواخت: `x = x_0 + v\,t` (https://physicshub.github.io/formulas#uniform-motion)
+- جهش از دیوار عمودی: `v_x \rightarrow -e\,v_x` (https://physicshub.github.io/formulas#coefficient-of-restitution)
+
+## [ماشین‌حساب عملیات برداری](https://physicshub.github.io/simulations/VectorsOperations)
+
+بردارها زبان فیزیک‌اند: نیرو، سرعت، شتاب و جابه‌جایی همه بردارند. دو بردار را در صفحه بکشید و جمع، تفاضل و ضرب داخلی آن‌ها را زنده ببینید، همراه با اندازه و جهت هر بردار. یک جعبه‌شن برای ساختن شهود، پیش از آنکه بردارها در همه مباحث بعدی بیایند.
+
+- Educational levels: دبیرستان, متوسطه اول
+- Difficulty: پایه
+- Topics: ریاضیات, بردارها, مثلثات
+
+### Controls
+- اندازه بردار A
+- زاویه بردار A
+- بردار B: دنبال نشانگر یا تعیین اندازه و زاویه
+- یکای طول (سانتی‌متر، متر یا پیکسل)
+- عمل (جمع / تفریق / ضرب داخلی)
+- ضریب اسکالر
+
+### Key concepts
+- اندازه و جهت بردار
+- جمع و تفریق سر به دم
+- مؤلفه‌های x و y
+- ضرب داخلی و زاویه میان بردارها
+
+### Governing formulas
+- اندازه بردار: `|\vec{a}| = \sqrt{a_x^{2} + a_y^{2}}` (https://physicshub.github.io/formulas#vector-magnitude)
+- جمع دو بردار: `\vec{a} + \vec{b} = (a_x + b_x,\; a_y + b_y)` (https://physicshub.github.io/formulas#vector-sum)
+- ضرب داخلی: `\vec{a}\cdot\vec{b} = a_x b_x + a_y b_y = |\vec{a}||\vec{b}|\cos\theta` (https://physicshub.github.io/formulas#dot-product)
+
+## [شتاب توپ](https://physicshub.github.io/simulations/BallAcceleration)
+
+توپ به سمت نشانگر شما کشیده می‌شود: هرچه نشانگر دورتر، توپ بیشتر شتاب می‌گیرد و با سرعت بیشتری می‌رسد. تصویری عملی از قانون دوم نیوتون — نیروی ثابت، شتاب ثابت می‌سازد، و شتاب آهنگ تغییر سرعت است، نه خود سرعت.
+
+- Educational levels: متوسطه اول, دبیرستان
+- Difficulty: پایه
+- Topics: سینماتیک, شتاب, تعاملی
+
+### Controls
+- قطر توپ
+- بیشینه سرعت
+- شتاب
+
+### Key concepts
+- شتاب به‌عنوان آهنگ تغییر سرعت
+- قانون دوم نیوتون، F = ma
+- حرکت با شتاب یکنواخت
+- چرا سرعت و شتاب می‌توانند جهات مختلف داشته باشند
+
+### Governing formulas
+- قانون دوم نیوتون: `\vec{F} = m\,\vec{a}` (https://physicshub.github.io/formulas#newtons-second-law)
+- سرعت در شتاب ثابت: `v = v_0 + a\,t` (https://physicshub.github.io/formulas#velocity-constant-acceleration)
+- جابه‌جایی در شتاب ثابت: `x = x_0 + v_0 t + \tfrac{1}{2} a t^{2}` (https://physicshub.github.io/formulas#displacement-constant-acceleration)
+
+## [گرانش توپ](https://physicshub.github.io/simulations/BallGravity)
+
+توپ زیر گرانش می‌افتد، از زمین بازمی‌گردد و در هر برخورد کمی انرژی از دست می‌دهد. شتاب گرانشی، جرم توپ، باد، اصطکاک و ضریب بازگشت را تغییر دهید تا اثر هر کدام را ببینید. سقوط آزاد، قوانین نیوتون و ضریب بازگشت را در یک صحنه به هم پیوند می‌دهد.
+
+- Educational levels: دبیرستان, متوسطه اول
+- Difficulty: پایه
+- Topics: دینامیک, گرانش, برخورد
+
+### Controls
+- جرم
+- قطر توپ
+- گرانش
+- شتاب باد
+- ضریب اصطکاک
+- ضریب بازگشت
+
+### Key concepts
+- سقوط آزاد و شتاب گرانشی g
+- وزن در برابر جرم
+- ضریب بازگشت
+- انرژی جنبشی و پتانسیل گرانشی
+
+### Governing formulas
+- وزن: `W = m\,g` (https://physicshub.github.io/formulas#weight)
+- سرعت پس از سقوط آزاد: `v = \sqrt{2 g h}` (https://physicshub.github.io/formulas#free-fall-speed)
+- ضریب بازگشت در یک جهش: `e = \dfrac{v_{\text{after}}}{v_{\text{before}}}` (https://physicshub.github.io/formulas#coefficient-of-restitution)
+
+## [شبیه‌ساز دستگاه جرم و فنر](https://physicshub.github.io/simulations/SpringConnection)
+
+جرمی از فنر آویزان است و نوسان می‌کند. فنر با نیرویی متناسب با کشیدگی‌اش به عقب می‌کشد (قانون هوک) و همان نیروی بازگرداننده خطی دقیقاً حرکت هماهنگ ساده می‌سازد. جرم، ثابت فنر یا میرایی را تغییر دهید و پاسخ دوره و افت نوسان را ببینید.
+
+- Educational levels: دبیرستان, متوسطه اول
+- Difficulty: گسترده
+- Topics: دینامیک, فنر, نوسان
+
+### Controls
+- جرم گوی
+- ثابت فنر
+- ضریب میرایی
+- طول استراحت
+- گرانش
+
+### Key concepts
+- قانون هوک
+- حرکت هماهنگ ساده
+- بسامد زاویه‌ای، دوره و بسامد
+- نوسان میرا
+
+### Governing formulas
+- قانون هوک: `F = -k\,x` (https://physicshub.github.io/formulas#hookes-law)
+- بسامد زاویه‌ای جرم روی فنر: `\omega = \sqrt{\dfrac{k}{m}}` (https://physicshub.github.io/formulas#spring-angular-frequency)
+- دوره جرم روی فنر: `T = 2\pi\sqrt{\dfrac{m}{k}}` (https://physicshub.github.io/formulas#spring-period)
+
+## [شبیه‌سازی آونگ ساده](https://physicshub.github.io/simulations/SimplePendulum)
+
+گوی روی نخ حول پایین‌ترین نقطه‌اش به این سو و آن سو می‌چرخد. برای نوسان‌های کوچک حرکت هماهنگ ساده است و دوره فقط به طول نخ و گرانش بستگی دارد — نه به جرم، و فقط کمی به دامنه؛ همان ویژگی که گالیله «هم‌زمانی» نامید. زاویه اولیه را زیاد کنید تا تقریب زاویه کوچک از کار بیفتد.
+
+- Educational levels: دبیرستان, متوسطه اول
+- Difficulty: پایه
+- Topics: دینامیک, نوسان, انرژی
+
+### Controls
+- طول
+- جرم
+- گرانش
+- میرایی
+- زاویه اولیه
+
+### Key concepts
+- گشتاور بازگرداننده گرانش
+- تقریب زاویه کوچک، sin θ ≈ θ
+- هم‌زمانی برای دامنه‌های کوچک
+- پایستگی انرژی میان بالا و پایین نوسان
+
+### Governing formulas
+- دوره آونگ ساده: `T = 2\pi\sqrt{\dfrac{L}{g}}` (https://physicshub.github.io/formulas#pendulum-period)
+- معادله حرکت آونگ: `\ddot{\theta} + \dfrac{g}{L}\sin\theta = 0` (https://physicshub.github.io/formulas#pendulum-equation-of-motion)
+- سرعت آونگ در پایین‌ترین نقطه: `v = \sqrt{2 g L\,(1 - \cos\theta_0)}` (https://physicshub.github.io/formulas#pendulum-speed-bottom)
+
+## [پرتابه و حرکت سهمی](https://physicshub.github.io/simulations/ParabolicMotion)
+
+پرتابه‌ای را پرتاب کنید و مسیرش را ببینید. با گرانش به‌عنوان تنها نیرو، حرکت افقی و عمودی مستقل‌اند: سرعت افقی ثابت می‌ماند و سرعت عمودی با g تغییر می‌کند، و ترکیب آن‌ها سهمی می‌سازد. پسا یا باد را بیفزایید تا ببینید مسیر آرمانی چگونه دگرگون می‌شود.
+
+- Educational levels: دبیرستان
+- Difficulty: پایه
+- Topics: سینماتیک, گرانش, ریاضیات
+
+### Controls
+- سرعت پرتاب
+- زاویه پرتاب
+- ارتفاع شروع
+- گرانش
+- پسای درجه دوم
+- شتاب باد
+
+### Key concepts
+- استقلال حرکت افقی و عمودی
+- مسیر سهمی‌شکل
+- برد، بیشینه ارتفاع و زمان پرواز
+- اثر زاویه پرتاب (۴۵ درجه برای بیشینه برد در خلأ)
+
+### Governing formulas
+- مسیر پرتابه: `y = x\tan\theta - \dfrac{g\,x^{2}}{2\,v_0^{2}\cos^{2}\theta}` (https://physicshub.github.io/formulas#projectile-trajectory)
+- برد پرتابه: `R = \dfrac{v_0^{2}\sin 2\theta}{g}` (https://physicshub.github.io/formulas#projectile-range)
+- بیشینه ارتفاع پرتابه: `H = \dfrac{v_0^{2}\sin^{2}\theta}{2g}` (https://physicshub.github.io/formulas#projectile-max-height)
+
+## [سطح شیب‌دار](https://physicshub.github.io/simulations/InclinedPlane)
+
+بلوکی روی شیب ایستاده است. گرانش همچنان مستقیم به پایین است، اما سطح آن را به مؤلفه‌ای در راستای شیب که لغزش را می‌گرداند و مؤلفه‌ای عمود بر شیب که نیروی عمودی و در نتیجه بیشینه اصطکاک را تعیین می‌کند تقسیم می‌کند. زاویه را تغییر دهید تا نقطه‌ای را پیدا کنید که اصطکاک ایستایی دیگر نمی‌تواند بلوک را نگه دارد.
+
+- Educational levels: دبیرستان
+- Difficulty: پایه
+- Topics: دینامیک, نیروها, اصطکاک
+
+### Controls
+- جرم
+- زاویه سطح
+- اصطکاک ایستایی μₛ
+- اصطکاک جنبشی μₖ
+- نیروی اعمالی
+- گرانش
+
+### Key concepts
+- تجزیه وزن به مؤلفه‌ها
+- نیروی عمودی به‌عنوان قید
+- اصطکاک ایستایی در برابر جنبشی
+- زاویه ریزش، tan θ = μₛ
+
+### Governing formulas
+- وزن در راستای شیب: `F_\parallel = m g \sin\theta` (https://physicshub.github.io/formulas#incline-parallel-force)
+- نیروی عمودی روی شیب: `N = m g \cos\theta` (https://physicshub.github.io/formulas#incline-normal-force)
+- بیشینه اصطکاک ایستایی: `f_{s,\max} = \mu_s N = \mu_s m g \cos\theta` (https://physicshub.github.io/formulas#static-friction-max)
+
+## [حرکت دایره‌ای](https://physicshub.github.io/simulations/CircularMotion)
+
+جسمی با سرعت ثابت دور دایره می‌گردد. اندازه سرعتش ثابت است اما جهت آن همیشه تغییر می‌کند، پس همیشه شتاب دارد — به سمت مرکز. این شتاب مرکزگرا به نیرویی واقعی به سمت داخل نیاز دارد؛ آن را بردارید و جسم در راستای مماس پرواز می‌کند، نه به بیرون.
+
+- Educational levels: دبیرستان, دانشگاه
+- Difficulty: گسترده
+- Topics: دینامیک, سینماتیک, بردارها
+
+### Controls
+- شعاع
+- سرعت مماسی
+- جرم
+- قطر توپ
+
+### Key concepts
+- حرکت دایره‌ای یکنواخت
+- شتاب مرکزگرا به سمت مرکز است
+- نیروی مرکزگرا از یک نیروی واقعی می‌آید (کشش، گرانش، اصطکاک)
+- سرعت زاویه‌ای و دوره
+
+### Governing formulas
+- شتاب مرکزگرا: `a_c = \dfrac{v^{2}}{r} = \omega^{2} r` (https://physicshub.github.io/formulas#centripetal-acceleration)
+- نیروی مرکزگرا: `F_c = \dfrac{m v^{2}}{r}` (https://physicshub.github.io/formulas#centripetal-force)
+- دوره حرکت دایره‌ای: `T = \dfrac{2\pi r}{v} = \dfrac{2\pi}{\omega}` (https://physicshub.github.io/formulas#circular-period)
+
+## [مسئله سه جسم](https://physicshub.github.io/simulations/ThreeBody)
+
+سه جرم از راه گرانش نیوتونی یکدیگر را می‌ربایند. برخلاف مسئله دو جسم، این دستگاه پاسخ بسته و کلی ندارد: حرکت آشوبناک است و تغییر کوچک در موقعیت یا سرعت آغازین به آینده‌ای کاملاً متفاوت می‌رسد. شبیه‌سازی معادلات را عددی و با گام‌های کوچک می‌گیرد تا در نزدیک شدن‌ها دقیق بماند.
+
+- Educational levels: دانشگاه, دبیرستان
+- Difficulty: پیشرفته
+- Topics: گرانش, سینماتیک, نیروها
+
+### Controls
+- چیدمان آغازین
+- جرم اجسام
+- ثابت گرانش
+- اندازه اجسام
+- تصادفی بودن
+
+### Key concepts
+- قانون گرانش عمومی نیوتون
+- برهم‌نهی نیروها از چند جسم
+- حساسیت به شرایط اولیه (آشوب قطعی)
+- انتگرال‌گیری عددی و بررسی پایستگی‌ها
+
+### Governing formulas
+- نیروی گرانش میان دو جسم: `\vec{F}_{ij} = -\,G\,\dfrac{m_i m_j}{|\vec{r}_{ij}|^{2}}\,\hat{r}_{ij}` (https://physicshub.github.io/formulas#newtons-law-of-gravitation)
+- نیروی گرانشی خالص: `\vec{F}_i = \sum_{j \ne i} \vec{F}_{ij}` (https://physicshub.github.io/formulas#gravitational-superposition)
+
+## [فنر افقی](https://physicshub.github.io/simulations/HorizontalSpring)
+
+جرمی روی سطح افقی بی‌اصطکاک با فنر به دیوار بسته شده است. گرانش در راستای حرکت نیست، پس فقط نیروی فنر نوسان را می‌گرداند — روشن‌ترین نمایش قانون هوک و حرکت هماهنگ ساده. جرم را بکشید تا دامنه را تعیین کنید و رها کنید.
+
+- Educational levels: دبیرستان, متوسطه اول
+- Difficulty: پایه
+- Topics: دینامیک, فنر, نوسان
+
+### Controls
+- جرم گوی
+- ثابت فنر
+- ضریب میرایی
+- طول استراحت
+
+### Key concepts
+- قانون هوک روی محور افقی
+- حرکت هماهنگ ساده
+- دامنه، دوره و فاز
+- انرژی مکانیکی کل بدون اصطکاک ثابت می‌ماند
+
+### Governing formulas
+- قانون هوک: `F = -k\,x` (https://physicshub.github.io/formulas#hookes-law)
+- حرکت هماهنگ ساده: `x(t) = A\cos(\omega t + \varphi)` (https://physicshub.github.io/formulas#shm-position)
+- انرژی کل: `E = \tfrac{1}{2} k A^{2}` (https://physicshub.github.io/formulas#elastic-potential-energy)
+
+## [آونگ دوگانه](https://physicshub.github.io/simulations/DoublePendulum)
+
+آونگ دومی از انتهای آونگ اول آویزان است. دستگاه فقط دو درجه آزادی دارد، اما حرکتش به‌آوازه آشوبناک است: دو بار از شروع تقریباً یکسان اجرا کنید و بازوها زود واگرا می‌شوند. این شبیه‌سازی معادلات دقیق لاگرانژی دو زاویه را می‌گیرد، نه یک حل‌کننده قید؛ پس آشوب فیزیکی است و نه اثر عددی.
+
+- Educational levels: دانشگاه
+- Difficulty: پیشرفته
+- Topics: دینامیک, نوسان, انرژی
+
+### Controls
+- طول ۱ و ۲
+- جرم ۱ و ۲
+- گرانش
+- میرایی
+- زاویه‌های اولیه
+
+### Key concepts
+- نوسانگرهای جفت‌شده
+- درجات آزادی و مختصات تعمیم‌یافته
+- آشوب قطعی و حساسیت به شرایط اولیه
+- پایستگی انرژی بدون میرایی
+
+### Governing formulas
+- لاگرانژی: `\mathcal{L} = T - V` (https://physicshub.github.io/formulas#lagrangian)
+- معادله اویلر–لاگرانژ: `\dfrac{d}{dt}\dfrac{\partial \mathcal{L}}{\partial \dot{q}_i} - \dfrac{\partial \mathcal{L}}{\partial q_i} = 0` (https://physicshub.github.io/formulas#euler-lagrange)
+
+## [شبیه‌سازی برخورد یک‌بعدی](https://physicshub.github.io/simulations/CollisionSimulation)
+
+دو جسم در یک خط حرکت می‌کنند و برخورد می‌کنند. تکانه در برخورد همیشه پایسته است؛ انرژی جنبشی فقط وقتی پایسته می‌ماند که برخورد کاملاً کشسان باشد. جرم‌ها، سرعت‌های اولیه و ضریب بازگشت را بگذارید و تکانه و انرژی جنبشی پیش و پس از برخورد را بخوانید تا ببینید کدام کمیت‌ها می‌مانند.
+
+- Educational levels: دبیرستان, متوسطه اول
+- Difficulty: پایه
+- Topics: برخورد, بردارها
+
+### Controls
+- جرم و سرعت توپ ۱
+- جرم و سرعت توپ ۲
+- ضریب بازگشت
+
+### Key concepts
+- پایستگی تکانه خطی
+- برخورد کشسان در برابر ناکشسان
+- ضریب بازگشت
+- چارچوب مرکز جرم
+
+### Governing formulas
+- پایستگی تکانه: `m_1 u_1 + m_2 u_2 = m_1 v_1 + m_2 v_2` (https://physicshub.github.io/formulas#momentum-conservation)
+- برخورد کشسان، سرعت نهایی جسم ۱: `v_1 = \dfrac{m_1 - m_2}{m_1 + m_2}\,u_1 + \dfrac{2 m_2}{m_1 + m_2}\,u_2` (https://physicshub.github.io/formulas#elastic-collision)
+- ضریب بازگشت: `e = \dfrac{v_2 - v_1}{u_1 - u_2}` (https://physicshub.github.io/formulas#coefficient-of-restitution)
+
+## [π از برخوردها](https://physicshub.github.io/simulations/PiCollisions)
+
+دو بلوک روی زمین بی‌اصطکاک می‌لغزند و یک طرف دیوار است. وقتی بلوک چپ ۱۰۰ᴺ برابر سنگین‌تر از راست باشد، تعداد کل برخوردها برابر N+1 رقم اول π می‌شود. پیوندی شگفت‌آور میان قوانین پایستگی برخورد کشسان و هندسه — برخوردها در فضای سرعت روی یک دایره زاویه‌ای می‌پیمایند.
+
+- Educational levels: دانشگاه, دبیرستان
+- Difficulty: گسترده
+- Topics: ریاضیات, نیروها, دینامیک
+
+### Controls
+- جرم بلوک کوچک
+- جرم بلوک بزرگ
+- سرعت‌های اولیه
+- اندازه بلوک‌ها
+
+### Key concepts
+- برخوردهای کاملاً کشسان در یک بعد
+- پایستگی تکانه و انرژی جنبشی
+- فضای پیکربندی/سرعت و چرخش‌ها
+- چرا شمارش دقیق است (هیچ برخوردی نباید جا بیفتد)
+
+### Governing formulas
+- π از برخورد بلوک‌ها: `N_{\text{collisions}} = \lfloor \pi \cdot 10^{N} \rfloor` (https://physicshub.github.io/formulas#pi-collision-count)
+- پایستگی تکانه: `m_1 u_1 + m_2 u_2 = m_1 v_1 + m_2 v_2` (https://physicshub.github.io/formulas#momentum-conservation)
+- انرژی جنبشی: `K = \tfrac{1}{2} m v^{2}` (https://physicshub.github.io/formulas#kinetic-energy)
+
+## [دایره مثلثاتی](https://physicshub.github.io/simulations/TrigonometricCircle)
+
+زاویه θ را دور دایره واحد بکشید و ببینید هر تابع مثلثاتی به‌صورت یک طول واقعی ظاهر می‌شود: سینوس و کسینوس به‌عنوان مختصات نقطه، تانژانت روی خط عمودی x = 1 و معکوس‌هایشان به‌صورت پاره‌های وابسته. موج سینوسی تعمیم‌یافته A·sin(ωθ + φ) کنارش رسم می‌شود و دایره را به نمودار پیوند می‌دهد.
+
+- Educational levels: متوسطه اول, دبیرستان
+- Difficulty: پایه
+- Topics: ریاضیات, مثلثات
+
+### Controls
+- تابع نمایش‌داده‌شده
+- سرعت چرخش
+- زاویه اولیه
+- دامنه A
+- بسامد ω
+- فاز φ
+
+### Key concepts
+- تعریف سینوس و کسینوس روی دایره واحد
+- تانژانت، کتانژانت، سکانت و کسکانت به‌صورت پاره‌ها
+- دامنه، بسامد زاویه‌ای و فاز موج سینوسی
+- توابع مثلثاتی معکوس
+
+### Governing formulas
+- اتحاد فیثاغورسی: `\sin^{2}\theta + \cos^{2}\theta = 1` (https://physicshub.github.io/formulas#pythagorean-identity)
+- تانژانت به‌صورت نسبت: `\tan\theta = \dfrac{\sin\theta}{\cos\theta}` (https://physicshub.github.io/formulas#tangent-ratio)
+- موج سینوسی: `y = A\sin(\omega\theta + \varphi)` (https://physicshub.github.io/formulas#sine-wave)
+
+## [ردیابی پرتو](https://physicshub.github.io/simulations/RayTracing)
+
+ردیاب پرتو تصویر را با دنبال کردن پرتوهای نور به عقب می‌سازد: از دوربین، از هر پیکسل، به درون صحنه. در نخستین سطحی که پرتو به آن می‌خورد، قوانین اپتیک هندسی رنگ را تعیین می‌کنند — اینکه سطح چقدر رو به نور است، نور چقدر دور است، چیزی سایه می‌اندازد یا نه، و سطح چه چیزی را بازمی‌تاباند. روی هر پیکسل بزنید تا پرتو آن را دنبال کنید و هر معادله را با عددهای زنده‌اش ببینید.
+
+- Educational levels: دانشگاه, دبیرستان
+- Difficulty: پایه
+- Topics: اپتیک, بردارها, تعاملی
+
+### Controls
+- موقعیت دوربین، کره و نور (در نمودار بکشید)
+- میدان دید
+- شعاع کره
+- شدت نور I₀
+- ضرایب محیطی، پخشی و بازتابی
+- درخشندگی n و بازتابندگی ρ
+
+### Key concepts
+- پرتوها به‌عنوان مدل اپتیک هندسی
+- برخورد پرتو و کره و ممیز
+- قانون کسینوس لامبرت
+- قانون عکس مجذور برای چشمه نقطه‌ای
+- سایه‌ها به‌عنوان مسیرهای خط راست مسدودشده
+- قانون بازتاب و درخشش‌های بازتابی
+
+### Governing formulas
+- پرتو پارامتری: `\vec{P}(t) = \vec{O} + t\,\hat{D}` (https://physicshub.github.io/formulas#ray-equation)
+- برخورد پرتو و کره: `\Delta = b^2 - 4ac,\quad b = 2\,\hat{D}\cdot(\vec{O}-\vec{C}),\quad c = |\vec{O}-\vec{C}|^2 - r^2` (https://physicshub.github.io/formulas#ray-sphere-intersection)
+- قانون عکس مجذور نور: `E = \dfrac{I_0}{d^2}` (https://physicshub.github.io/formulas#inverse-square-law)
+- قانون کسینوس لامبرت: `I_d = k_d\,E\,\max(0,\ \hat{N}\cdot\hat{L})` (https://physicshub.github.io/formulas#lamberts-cosine-law)
+- قانون بازتاب: `\hat{D}_r = \hat{D} - 2(\hat{D}\cdot\hat{N})\,\hat{N}` (https://physicshub.github.io/formulas#law-of-reflection)
+
+## [قوانین مدار کیرشهف](https://physicshub.github.io/simulations/KirchhoffCircuit)
+
+چهار مدار جریان مستقیم — یک حلقه ساده، سه مقاومت سری، سه مقاومت موازی و یک شبکه دوحلقه‌ای با دو پیل — که زنده با قوانین کیرشهف حل می‌شوند. حامل‌های بار در هر سیم با سرعتی متناسب با جریان همان شاخه حرکت می‌کنند، مقاومت‌ها با توانی که تلف می‌کنند می‌درخشند، و خوانش هر حلقه را جمله‌به‌جمله می‌پیماید تا ببینید ولتاژها دقیقاً صفر می‌شوند.
+
+- Educational levels: دبیرستان, متوسطه اول
+- Difficulty: گسترده
+- Topics: الکترومغناطیس, انرژی, تعاملی
+
+### Controls
+- چیدمان مدار
+- نیروی محرکه هر پیل
+- مقاومت داخلی هر پیل
+- سه مقاومت
+
+### Key concepts
+- قانون جریان کیرشهف (قاعده گره) به‌عنوان پایستگی بار
+- قانون ولتاژ کیرشهف (قاعده حلقه) به‌عنوان پایستگی انرژی
+- قانون اهم و مقاومت معادل در سری و موازی
+- نیروی محرکه، مقاومت داخلی و ولتاژ دو سر
+- توان داده‌شده توسط پیل و تلف‌شده به گرما
+- قرارداد علامت: جریان منفی شاخه یعنی پیل در حال شارژ است
+
+### Governing formulas
+- قانون اهم: `V = IR` (https://physicshub.github.io/formulas#ohms-law)
+- قاعده گره (KCL): `\sum_{\text{into node}} I = \sum_{\text{out of node}} I` (https://physicshub.github.io/formulas#kirchhoffs-current-law)
+- قاعده حلقه (KVL): `\sum_{\text{closed loop}} \Delta V = 0` (https://physicshub.github.io/formulas#kirchhoffs-voltage-law)
+- جریان در شاخه‌ای با نیروی محرکه E و مقاومت R: `I = \dfrac{V_{\text{from}} - V_{\text{to}} + E}{R}` (https://physicshub.github.io/formulas#ohms-law)
+- ولتاژ دو سر: `V_{\text{term}} = E - I r` (https://physicshub.github.io/formulas#emf-terminal-voltage)
+- توان تلف‌شده در مقاومت: `P = I^{2} R` (https://physicshub.github.io/formulas#joule-heating)
+
+## [ارابه و جرم آویزان](https://physicshub.github.io/simulations/CartPulley)
+
+جرمی آویزان، ارابه‌ای را روی ریل افقی می‌کشد. جرم‌ها را تغییر دهید تا کشش نخ را با وزن آویزان مقایسه کنید. مدل، ریل بدون اصطکاک و نخی سبک و کشش‌ناپذیر روی قرقره‌ای بی‌جرم و بی‌اصطکاک فرض می‌کند. ارابه به مانعی ثابت می‌رسد و انیمیشن هر دو جسم را متوقف می‌کند؛ خود برخورد مدل نشده است. برای اجرای دوباره بازنشانی کنید.
+
+- Educational levels: دبیرستان
+- Difficulty: پایه
+- Topics: دینامیک, نیروها, گرانش
+
+### Controls
+- جرم ارابه
+- جرم آویزان
+- گرانش
+
+### Key concepts
+- قانون دوم نیوتون
+- اجسام متصل، شتاب یکسان دارند
+- کشش نخ کمتر از وزن آویزان است
+
+### Governing formulas
+- قانون دوم نیوتون: `\vec{F} = m\,\vec{a}` (https://physicshub.github.io/formulas#newtons-second-law)

@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>PhysicsHub Blog</title>
+  <subtitle>Free, open-source interactive physics simulations with written theory for students, teachers and developers.</subtitle>
+  <link href="https://physicshub.github.io/feed.xml" rel="self" />
+  <link href="https://physicshub.github.io/blog" />
+  <id>https://physicshub.github.io/blog</id>
+  <updated>2026-09-24T00:00:00Z</updated>
+  <author><name>PhysicsHub</name><uri>https://physicshub.github.io/</uri></author>
+  <entry>
+    <title>فیزیک دوازدهم: راهنمای کامل همه فصل‌ها با فرمول و مثال</title>
+    <link href="https://physicshub.github.io/blog/class-12-physics-complete-guide" />
+    <id>https://physicshub.github.io/blog/class-12-physics-complete-guide</id>
+    <published>2026-03-09T00:00:00Z</published>
+    <updated>2026-09-24T00:00:00Z</updated>
+    <summary>فیزیک سال دوازدهم فصل به فصل: توضیح روشن، فرمول‌های کلیدی، اثبات‌ها و راهبرد آزمون، از الکتریسیته ساکن تا نیمه‌رساناها.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دبیرستان" />
+    <category term="گسترده" />
+    <category term="فیزیک" />
+    <category term="الکترومغناطیس" />
+    <category term="اپتیک" />
+    <category term="کوانتوم" />
+    <category term="موج" />
+  </entry>
+  <entry>
+    <title>چرا آسمان آبی است؟</title>
+    <link href="https://physicshub.github.io/blog/why-is-the-sky-blue" />
+    <id>https://physicshub.github.io/blog/why-is-the-sky-blue</id>
+    <published>2026-09-24T00:00:00Z</published>
+    <updated>2026-09-24T00:00:00Z</updated>
+    <summary>مولکول‌های هوا نور آبی با طول موج کوتاه را حدود شش برابر بیش از نور سرخ پراکنده می‌کنند — پراکندگی رایلی. همین اثر غروب را سرخ و ابرها را سفید می‌کند.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="متوسطه اول" />
+    <category term="پایه" />
+    <category term="فیزیک" />
+    <category term="اپتیک" />
+    <category term="موج" />
+  </entry>
+  <entry>
+    <title>چرا فلز از چوب سردتر حس می‌شود؟</title>
+    <link href="https://physicshub.github.io/blog/why-does-metal-feel-colder-than-wood" />
+    <id>https://physicshub.github.io/blog/why-does-metal-feel-colder-than-wood</id>
+    <published>2026-09-24T00:00:00Z</published>
+    <updated>2026-09-24T00:00:00Z</updated>
+    <summary>فلز و چوب در یک اتاق دمای یکسان دارند. فلز سردتر حس می‌شود چون گرما را بسیار سریع‌تر از چوب از پوست شما می‌گیرد.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دبیرستان" />
+    <category term="پایه" />
+    <category term="فیزیک" />
+    <category term="ترمودینامیک" />
+  </entry>
+  <entry>
+    <title>تفاوت برخورد کشسان و ناکشسان چیست؟</title>
+    <link href="https://physicshub.github.io/blog/elastic-inelastic-collisions" />
+    <id>https://physicshub.github.io/blog/elastic-inelastic-collisions</id>
+    <published>2026-09-24T00:00:00Z</published>
+    <updated>2026-09-24T00:00:00Z</updated>
+    <summary>تکانه در هر برخورد پایسته می‌ماند؛ انرژی جنبشی فقط در برخورد کشسان. هر دو حالت را با عدد ببینید، همراه ضریب بازگشت که آن‌ها را به هم وصل می‌کند.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دبیرستان" />
+    <category term="پایه" />
+    <category term="فیزیک" />
+    <category term="برخورد" />
+    <category term="انرژی" />
+    <category term="دینامیک" />
+  </entry>
+  <entry>
+    <title>دایره واحد چیست؟</title>
+    <link href="https://physicshub.github.io/blog/unit-circle-trigonometry" />
+    <id>https://physicshub.github.io/blog/unit-circle-trigonometry</id>
+    <published>2026-09-24T00:00:00Z</published>
+    <updated>2026-09-24T00:00:00Z</updated>
+    <summary>روی دایره‌ای با شعاع ۱، کسینوس و سینوس مختصات x و y نقطه در زاویه θ هستند. تانژانت و بقیه توابع هم طول‌اند — و sin(ωθ+φ) یک موج است.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="متوسطه اول" />
+    <category term="پایه" />
+    <category term="ریاضیات" />
+    <category term="مثلثات" />
+    <category term="موج" />
+  </entry>
+  <entry>
+    <title>چرا آذرخش را پیش از رعد می‌بینیم؟</title>
+    <link href="https://physicshub.github.io/blog/why-do-we-see-lightning-before-thunder" />
+    <id>https://physicshub.github.io/blog/why-do-we-see-lightning-before-thunder</id>
+    <published>2026-09-24T00:00:00Z</published>
+    <updated>2026-09-24T00:00:00Z</updated>
+    <summary>نور نزدیک به یک میلیون بار سریع‌تر از صوت است. ثانیه‌های میان آذرخش و رعد را بشمارید و بر ۳ تقسیم کنید تا فاصله را به کیلومتر داشته باشید.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="متوسطه اول" />
+    <category term="پایه" />
+    <category term="فیزیک" />
+    <category term="موج" />
+    <category term="سینماتیک" />
+  </entry>
+  <entry>
+    <title>هواپیما چطور پرواز می‌کند؟</title>
+    <link href="https://physicshub.github.io/blog/how-do-airplanes-fly" />
+    <id>https://physicshub.github.io/blog/how-do-airplanes-fly</id>
+    <published>2026-09-24T00:00:00Z</published>
+    <updated>2026-09-24T00:00:00Z</updated>
+    <summary>بال هوا را به پایین می‌راند و هوا بال را به بالا. این برآر با مربع سرعت بزرگ می‌شود و در پرواز افقی با وزن هواپیما برابر می‌شود.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دبیرستان" />
+    <category term="پایه" />
+    <category term="فیزیک" />
+    <category term="سیالات" />
+    <category term="نیروها" />
+  </entry>
+  <entry>
+    <title>سطح شیب‌دار چطور کار می‌کند؟</title>
+    <link href="https://physicshub.github.io/blog/inclined-plane-forces" />
+    <id>https://physicshub.github.io/blog/inclined-plane-forces</id>
+    <published>2026-09-24T00:00:00Z</published>
+    <updated>2026-09-24T00:00:00Z</updated>
+    <summary>روی شیب، وزن به دو بخش mg sin θ در راستای شیب و mg cos θ عمود بر آن تجزیه می‌شود. اصطکاک تعیین می‌کند جسم می‌لغزد یا نه — با شبیه‌سازی.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دبیرستان" />
+    <category term="پایه" />
+    <category term="فیزیک" />
+    <category term="نیروها" />
+    <category term="اصطکاک" />
+    <category term="دینامیک" />
+  </entry>
+  <entry>
+    <title>نیروی مرکزگرا چیست؟</title>
+    <link href="https://physicshub.github.io/blog/circular-motion-centripetal-force" />
+    <id>https://physicshub.github.io/blog/circular-motion-centripetal-force</id>
+    <published>2026-09-24T00:00:00Z</published>
+    <updated>2026-09-24T00:00:00Z</updated>
+    <summary>جسمی در حرکت دایره‌ای همیشه به سمت مرکز شتاب دارد و نیرویی به داخل به اندازه F = mv²/r لازم دارد. اگر این نیرو از میان برود، جسم به خط راست می‌رود.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دبیرستان" />
+    <category term="گسترده" />
+    <category term="فیزیک" />
+    <category term="نیروها" />
+    <category term="شتاب" />
+    <category term="بردارها" />
+  </entry>
+  <entry>
+    <title>چرا فضانوردان در فضا شناورند؟</title>
+    <link href="https://physicshub.github.io/blog/why-do-astronauts-float-in-space" />
+    <id>https://physicshub.github.io/blog/why-do-astronauts-float-in-space</id>
+    <published>2026-09-24T00:00:00Z</published>
+    <updated>2026-09-24T00:00:00Z</updated>
+    <summary>گرانش در ایستگاه فضایی بین‌المللی هنوز نزدیک ۹۰ درصد مقدار روی زمین است. فضانوردان شناورند چون خودشان و ایستگاه پیوسته در سقوط آزاد دور زمین‌اند.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دبیرستان" />
+    <category term="پایه" />
+    <category term="فیزیک" />
+    <category term="گرانش" />
+    <category term="نیروها" />
+  </entry>
+  <entry>
+    <title>چرا آونگ دوتایی آشوب‌ناک است؟</title>
+    <link href="https://physicshub.github.io/blog/double-pendulum-chaos" />
+    <id>https://physicshub.github.io/blog/double-pendulum-chaos</id>
+    <published>2026-09-24T00:00:00Z</published>
+    <updated>2026-09-24T00:00:00Z</updated>
+    <summary>یک آونگ را از آونگ دیگر بیاویزید تا حرکت پیش‌بینی‌ناپذیر شود: اختلاف یک‌میلیونیم رادیان در شروع، در چند ثانیه به مسیری کاملاً متفاوت می‌رسد.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دانشگاه" />
+    <category term="پیشرفته" />
+    <category term="فیزیک" />
+    <category term="نوسان" />
+    <category term="دینامیک" />
+  </entry>
+  <entry>
+    <title>فیزیک چیست؟ یک معرفی تصویری</title>
+    <link href="https://physicshub.github.io/blog/what-is-physics" />
+    <id>https://physicshub.github.io/blog/what-is-physics</id>
+    <published>2026-03-09T00:00:00Z</published>
+    <updated>2026-09-23T00:00:00Z</updated>
+    <summary>فیزیک علم ماده، انرژی، فضا، زمان و نیروهای میان آن‌هاست. راهنمای تصویری کوتاه درباره اینکه چه می‌خواند، چطور کار می‌کند و از کجا شروع کنید.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دبستان" />
+    <category term="پایه" />
+    <category term="فیزیک" />
+    <category term="سینماتیک" />
+    <category term="انرژی" />
+    <category term="کوانتوم" />
+    <category term="نسبیت" />
+  </entry>
+  <entry>
+    <title>توپ جهنده چطور کار می‌کند؟</title>
+    <link href="https://physicshub.github.io/blog/physics-bouncing-ball-comprehensive-educational-guide" />
+    <id>https://physicshub.github.io/blog/physics-bouncing-ball-comprehensive-educational-guide</id>
+    <published>2026-01-23T00:00:00Z</published>
+    <updated>2026-09-23T00:00:00Z</updated>
+    <summary>توپ جهنده در هر برخورد سرعت کم می‌کند و کسری e (ضریب بازگشت) نگه می‌دارد. هر جهش به e² ارتفاع قبلی می‌رسد — با شبیه‌سازی.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دبیرستان" />
+    <category term="پایه" />
+    <category term="فیزیک" />
+    <category term="سینماتیک" />
+    <category term="انرژی" />
+    <category term="برخورد" />
+  </entry>
+  <entry>
+    <title>چطور یک توپ جهنده را کدنویسی کنیم؟</title>
+    <link href="https://physicshub.github.io/blog/coding-a-bouncing-ball-simulation" />
+    <id>https://physicshub.github.io/blog/coding-a-bouncing-ball-simulation</id>
+    <published>2026-09-23T00:00:00Z</published>
+    <updated>2026-09-23T00:00:00Z</updated>
+    <summary>گرانش، یک زمین و ضریب بازگشت، توپ جهنده می‌سازند — ولی بررسی ساده برخورد انرژی را عوض می‌کند. زمان برخورد را در JavaScript دقیق مدیریت کنید.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دانشگاه" />
+    <category term="گسترده" />
+    <category term="فیزیک" />
+    <category term="برخورد" />
+    <category term="برنامه‌نویسی" />
+  </entry>
+  <entry>
+    <title>سقوط آزاد چطور کار می‌کند؟</title>
+    <link href="https://physicshub.github.io/blog/ball-free-fall-comprehensive-guide" />
+    <id>https://physicshub.github.io/blog/ball-free-fall-comprehensive-guide</id>
+    <published>2026-01-24T00:00:00Z</published>
+    <updated>2026-09-23T00:00:00Z</updated>
+    <summary>در سقوط آزاد هر جسمی با شتاب g ≈ ۹٫۸۱ متر بر ثانیه مربع شتاب می‌گیرد، هر جرمی که داشته باشد. معادله‌ها، گرانش در جهان‌های دیگر و اینکه مقاومت هوا چگونه سرعت حد را تعیین می‌کند.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دبیرستان" />
+    <category term="پایه" />
+    <category term="فیزیک" />
+    <category term="گرانش" />
+    <category term="سینماتیک" />
+    <category term="شتاب" />
+  </entry>
+  <entry>
+    <title>مقاومت هوا را چطور کدنویسی کنیم؟</title>
+    <link href="https://physicshub.github.io/blog/simulating-air-resistance-in-code" />
+    <id>https://physicshub.github.io/blog/simulating-air-resistance-in-code</id>
+    <published>2026-09-23T00:00:00Z</published>
+    <updated>2026-09-23T00:00:00Z</updated>
+    <summary>یک جمله مقاومت متناسب با v² به جسم در حال سقوط بیفزایید تا به سرعت حد برسد. با چند خط JavaScript کدش کنید و با حل دقیق بسنجید.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دانشگاه" />
+    <category term="گسترده" />
+    <category term="فیزیک" />
+    <category term="گرانش" />
+    <category term="برنامه‌نویسی" />
+  </entry>
+  <entry>
+    <title>آونگ چطور کار می‌کند؟</title>
+    <link href="https://physicshub.github.io/blog/physics-of-pendulum-explained" />
+    <id>https://physicshub.github.io/blog/physics-of-pendulum-explained</id>
+    <published>2026-01-26T00:00:00Z</published>
+    <updated>2026-09-23T00:00:00Z</updated>
+    <summary>دوره آونگ فقط به طول و گرانش بستگی دارد، نه به جرم: T = 2π√(L/g). فیزیک نوسان، انرژی و میرایی، با شبیه‌سازی.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دبیرستان" />
+    <category term="گسترده" />
+    <category term="فیزیک" />
+    <category term="نوسان" />
+    <category term="انرژی" />
+  </entry>
+  <entry>
+    <title>چطور آونگ را در کد شبیه‌سازی کنیم؟</title>
+    <link href="https://physicshub.github.io/blog/simulating-a-pendulum-in-code" />
+    <id>https://physicshub.github.io/blog/simulating-a-pendulum-in-code</id>
+    <published>2026-09-23T00:00:00Z</published>
+    <updated>2026-09-23T00:00:00Z</updated>
+    <summary>معادله آونگ را به حالتی تبدیل کنید که بتوانید گام‌به‌گام جلو ببرید. اویلر صریح، اویلر نیمه‌صریح و RK4 را با عددهای واقعی دریفت انرژی در JavaScript مقایسه کنید.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دانشگاه" />
+    <category term="پیشرفته" />
+    <category term="فیزیک" />
+    <category term="نوسان" />
+    <category term="برنامه‌نویسی" />
+  </entry>
+  <entry>
+    <title>ردیابی پرتو چطور کار می‌کند؟</title>
+    <link href="https://physicshub.github.io/blog/how-does-ray-tracing-work" />
+    <id>https://physicshub.github.io/blog/how-does-ray-tracing-work</id>
+    <published>2026-09-23T00:00:00Z</published>
+    <updated>2026-09-23T00:00:00Z</updated>
+    <summary>ردیابی پرتو، پرتوهای نور را از دوربین و در خلاف جهت، از هر پیکسل می‌گذراند و در محل برخورد قواعد اپتیک را اعمال می‌کند تا رنگ پیکسل را پیدا کند.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دانشگاه" />
+    <category term="پایه" />
+    <category term="فیزیک" />
+    <category term="اپتیک" />
+    <category term="بردارها" />
+  </entry>
+  <entry>
+    <title>قواعد کیرشهف به زبان ساده</title>
+    <link href="https://physicshub.github.io/blog/kirchhoffs-circuit-laws-explained" />
+    <id>https://physicshub.github.io/blog/kirchhoffs-circuit-laws-explained</id>
+    <published>2026-09-11T00:00:00Z</published>
+    <updated>2026-09-11T00:00:00Z</updated>
+    <summary>چرا جریان در گره تقسیم می‌شود و چرا جمع ولتاژها در یک حلقه همیشه صفر است — با یک شبکه دوحلقه‌ای حل‌شده، قرارداد علامت‌ها و روش گرهی که شبیه‌سازی برای حل مدار به کار می‌برد.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دبیرستان" />
+    <category term="گسترده" />
+    <category term="فیزیک" />
+    <category term="الکترومغناطیس" />
+    <category term="انرژی" />
+  </entry>
+  <entry>
+    <title>بردارها: مؤلفه‌ها، جمع، ضرب داخلی و خارجی</title>
+    <link href="https://physicshub.github.io/blog/comprehensive-guide-to-vector-operations" />
+    <id>https://physicshub.github.io/blog/comprehensive-guide-to-vector-operations</id>
+    <published>2026-01-22T00:00:00Z</published>
+    <updated>2026-09-06T00:00:00Z</updated>
+    <summary>بردار اندازه و جهت دارد. آن را به مؤلفه‌ها بشکنید تا جمع، بزرگ‌کردن، ضرب داخلی و خارجی همه حساب ساده شوند.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دبیرستان" />
+    <category term="پایه" />
+    <category term="ریاضیات" />
+    <category term="فیزیک" />
+    <category term="بردارها" />
+    <category term="مثلثات" />
+  </entry>
+  <entry>
+    <title>توپ چگونه به سمت هدف شتاب می‌گیرد؟</title>
+    <link href="https://physicshub.github.io/blog/ball-uniformly-accelerated-motion" />
+    <id>https://physicshub.github.io/blog/ball-uniformly-accelerated-motion</id>
+    <published>2026-01-21T00:00:00Z</published>
+    <updated>2026-09-06T00:00:00Z</updated>
+    <summary>شتاب یعنی آهنگ تغییر سرعت. شتاب ثابت را به سمت هدف بگیرید: توپ تندتر می‌رود، از هدف می‌گذرد و برمی‌گردد — دلیلش اینجاست.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="متوسطه اول" />
+    <category term="پایه" />
+    <category term="فیزیک" />
+    <category term="سینماتیک" />
+    <category term="شتاب" />
+  </entry>
+  <entry>
+    <title>فنر چطور کار می‌کند؟</title>
+    <link href="https://physicshub.github.io/blog/spring-connection" />
+    <id>https://physicshub.github.io/blog/spring-connection</id>
+    <published>2026-01-21T00:00:00Z</published>
+    <updated>2026-09-06T00:00:00Z</updated>
+    <summary>فنر به نسبت کشیدگی پس می‌زند (قانون هوک) — به همین دلیل جرم روی فنر نوسان می‌کند. فیزیک آن، با شبیه‌سازی.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دبیرستان" />
+    <category term="گسترده" />
+    <category term="فیزیک" />
+    <category term="نوسان" />
+    <category term="فنر" />
+    <category term="انرژی" />
+  </entry>
+  <entry>
+    <title>حرکت پرتابی چطور کار می‌کند؟</title>
+    <link href="https://physicshub.github.io/blog/projectile-parabolic-motion" />
+    <id>https://physicshub.github.io/blog/projectile-parabolic-motion</id>
+    <published>2026-01-21T00:00:00Z</published>
+    <updated>2026-09-06T00:00:00Z</updated>
+    <summary>گرانش پرتابه را به پایین می‌کشد و سرعت افقی ثابت می‌ماند؛ با هم سهمی می‌سازند. معادله‌ها، برد و زاویه، با یک پرتابگر.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دبیرستان" />
+    <category term="پایه" />
+    <category term="فیزیک" />
+    <category term="سینماتیک" />
+    <category term="گرانش" />
+    <category term="شتاب" />
+  </entry>
+  <entry>
+    <title>مسئله سه جسم: معادله‌ای که فیزیک را به زانو درآورد</title>
+    <link href="https://physicshub.github.io/blog/physics-behind-three-body-problem" />
+    <id>https://physicshub.github.io/blog/physics-behind-three-body-problem</id>
+    <published>2026-04-20T00:00:00Z</published>
+    <updated>2026-09-06T00:00:00Z</updated>
+    <summary>دو جسم زیر گرانش کاملاً پیش‌بینی‌شدنی‌اند؛ سه جسم آشوب‌ناک. چرا مسئله سه جسم فرمول ندارد.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دانشگاه" />
+    <category term="پیشرفته" />
+    <category term="فیزیک" />
+    <category term="گرانش" />
+    <category term="دینامیک" />
+    <category term="نسبیت" />
+    <category term="انیمیشن" />
+  </entry>
+  <entry>
+    <title>چگونه برخورد دو جسم لغزنده عدد پی را حساب می‌کند</title>
+    <link href="https://physicshub.github.io/blog/pi-from-block-collisions-explained" />
+    <id>https://physicshub.github.io/blog/pi-from-block-collisions-explained</id>
+    <published>2026-06-02T00:00:00Z</published>
+    <updated>2026-09-06T00:00:00Z</updated>
+    <summary>دو جسم بدون اصطکاک و یک دیوار، همه برخوردها کشسان: تعداد برخوردها رقم‌های π را می‌دهد. از نخستین برخورد تا اثبات.</summary>
+    <author><name>PhysicsHub Community</name></author>
+    <category term="دانشگاه" />
+    <category term="گسترده" />
+    <category term="فیزیک" />
+    <category term="ریاضیات" />
+    <category term="سینماتیک" />
+    <category term="انرژی" />
+    <category term="برخورد" />
+  </entry>
+</feed>

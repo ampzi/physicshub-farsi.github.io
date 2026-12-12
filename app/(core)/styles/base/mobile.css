@@ -1,0 +1,102 @@
+/* ============================================================================
+   MOBILE — small, additive fixes that the component sheets do not cover.
+
+   The site already has responsive tiers in each component (header 1280/1080/
+   640/400px, menus and grids below that). These rules only remove the
+   remaining phone problems, so they are safe to load last:
+
+     • no sideways page scroll from wide panels, code or long words
+     • 16px inputs, so iOS does not zoom the page on focus
+     • 44px touch targets for the small icon buttons
+     • safe-area padding for notched phones
+     • no accidental text-size inflation in landscape
+   ============================================================================ */
+
+html {
+  /* iOS grows text in landscape when this is missing. */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  /* A single wide child (table, formula, canvas) must not slide the whole
+     page. `clip` keeps sticky/fixed positioning working. */
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+img,
+svg,
+video,
+canvas,
+iframe {
+  max-width: 100%;
+}
+
+/* Long identifiers and URLs wrap instead of pushing the layout wider. */
+body {
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 640px) {
+  /* iOS Safari zooms the viewport when a focused field is smaller than
+     16px. Keep the visual 0.95rem look but never go under 16px on phones. */
+  input,
+  textarea,
+  select {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  /* Code blocks scroll on their own instead of widening the page. */
+  pre {
+    overflow-x: auto;
+    max-width: 100%;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Icon-only buttons in the chrome reach the 44px touch minimum without
+     changing the visual square (header.css owns the size). */
+  .menu-toggle,
+  .nav-close,
+  .back-to-top,
+  .lang-switcher__option,
+  .curriculum-switcher__option {
+    min-height: 44px;
+  }
+
+  .lang-switcher__option,
+  .curriculum-switcher__option {
+    display: flex;
+    align-items: center;
+  }
+
+  /* Notches and rounded corners: keep content inside the safe area. */
+  .footer-content,
+  .footer-bottom {
+    padding-left: max(1rem, env(safe-area-inset-left));
+    padding-right: max(1rem, env(safe-area-inset-right));
+    padding-bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+
+  /* The floating scroll-to-top button must clear the home indicator. */
+  .back-to-top {
+    bottom: calc(env(safe-area-inset-bottom, 0px) - 20px);
+  }
+
+  .back-to-top.visible {
+    bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* Touch devices: hover glows that never clear on tap only add noise. */
+@media (hover: none) {
+  .nav-link:hover::after,
+  .nav-link:focus-visible::after {
+    transform: scaleX(0);
+  }
+
+  a:hover {
+    text-shadow: none;
+  }
+}
